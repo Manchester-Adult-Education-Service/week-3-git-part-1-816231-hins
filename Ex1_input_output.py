@@ -50,6 +50,10 @@ print(f"Hello {name} ! next year you will be {age + 1} .")
 #   Example:
 #   "Hello Alice, next year you will be 26. Your favourite colour is blue
 #   and you really like pizza!"
+favourite_colour=input("Which is your favourite colour?")
+favourite_food=input("What is your favourite food?")
+print(f"Hello {name} ,next year you will be {age + 1} .Your favourite colour is {favourite_colour} and you really like {favourite_food}")
+
 #
 # - Make sure you use variables for all inputs and format the output clearly.
 #
